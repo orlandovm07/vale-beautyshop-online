@@ -33,6 +33,14 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
+    "category": "Shimmer Fragrance Mist",
+    "name": "Apple Aphrodisiac",
+    "ml": 250,
+    "available": true,
+    "image": "img/73.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
     "category": "Hair & Body Mist",
     "name": "Apple Golden Amber",
     "ml": 236,
@@ -70,6 +78,30 @@ const PRODUCTS = [
     "ml": 250,
     "available": true,
     "image": "img/09.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Shimmer Fragrance Lotion",
+    "name": "Bare Vanilla Bubbly",
+    "ml": 236,
+    "available": true,
+    "image": "img/83.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Shimmer Fragrance Mist",
+    "name": "Bare Vanilla Bubbly",
+    "ml": 250,
+    "available": true,
+    "image": "img/65.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Gift Set",
+    "name": "Bare Vanilla Mini Duo",
+    "ml": "2 × 75",
+    "available": true,
+    "image": "img/59.webp"
   },
   {
     "brand": "EOS",
@@ -113,11 +145,35 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
+    "category": "Fragrance Lotion",
+    "name": "Blush Cherry Royale",
+    "ml": 236,
+    "available": true,
+    "image": "img/90.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Mist",
+    "name": "Blush Cherry Royale",
+    "ml": 250,
+    "available": true,
+    "image": "img/79.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
     "category": "Fragrance Mist",
     "name": "Bombshell",
     "ml": 250,
     "available": true,
     "image": "img/15.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Bombshell",
+    "ml": 100,
+    "available": true,
+    "image": "img/97.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -137,11 +193,27 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Bombshell Intense",
+    "ml": 100,
+    "available": true,
+    "image": "img/98.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
     "category": "Fine Fragance Mist",
     "name": "Bombshell Passion",
     "ml": 250,
     "available": true,
     "image": "img/18.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Bombshell Passion",
+    "ml": 100,
+    "available": true,
+    "image": "img/99.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -160,374 +232,12 @@ const PRODUCTS = [
     "image": "img/20.webp"
   },
   {
-    "brand": "Vaseline",
-    "category": "Body Lotion",
-    "name": "Cocoa Radiant",
-    "ml": 295,
-    "available": true,
-    "image": "img/21.webp"
-  },
-  {
-    "brand": "Vaseline",
-    "category": "Body Lotion",
-    "name": "Cocoa Radiant",
-    "ml": 600,
-    "available": true,
-    "image": "img/22.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Hydrating Body Lotion",
-    "name": "Coconut Milk Rose",
-    "ml": 296,
-    "available": true,
-    "image": "img/23.webp"
-  },
-  {
-    "brand": "EOS",
-    "category": "Body Lotion",
-    "name": "Coconut Waters",
-    "ml": 473,
-    "available": true,
-    "image": "img/24.webp"
-  },
-  {
-    "brand": "Olay",
-    "category": "Bath Set",
-    "name": "Holiday Harmony",
-    "ml": 1093,
-    "available": true,
-    "image": "img/25.webp"
-  },
-  {
-    "brand": "Olay",
-    "category": "Bath Set",
-    "name": "Holiday Hydration",
-    "ml": 1093,
-    "available": true,
-    "image": "img/26.webp"
-  },
-  {
-    "brand": "Dove",
-    "category": "Body Wash",
-    "name": "Holiday Treats – 3 Pack",
-    "ml": "3 × 680",
-    "available": true,
-    "image": "img/91.webp"
-  },
-  {
-    "brand": "EOS",
-    "category": "Body Lotion",
-    "name": "Jasmine Peach",
-    "ml": 473,
-    "available": true,
-    "image": "img/27.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Hair & Body Mist",
-    "name": "Lavender Cashmere Wood",
-    "ml": 236,
-    "available": true,
-    "image": "img/28.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Hydrating Body Lotion",
-    "name": "Lavender Cashmere Wood",
-    "ml": 296,
-    "available": true,
-    "image": "img/29.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Love Spell",
-    "ml": 236,
-    "available": true,
-    "image": "img/30.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Love Spell",
-    "ml": 250,
-    "available": true,
-    "image": "img/31.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Midnight Bloom",
-    "ml": 250,
-    "available": true,
-    "image": "img/32.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Midnight Bloom",
-    "ml": 236,
-    "available": true,
-    "image": "img/33.webp"
-  },
-  {
-    "brand": "Old Spice",
-    "category": "Bath Set",
-    "name": "Old Sice Edition Gift",
-    "ml": 791,
-    "available": true,
-    "image": "img/34.webp"
-  },
-  {
-    "brand": "Dove",
-    "category": "Body Scrub",
-    "name": "Pear Delight",
-    "ml": null,
-    "available": true,
-    "image": "img/92.webp"
-  },
-  {
-    "brand": "Dove",
-    "category": "Body Scrub",
-    "name": "Peppermint Bark",
-    "ml": null,
-    "presentation": "425 g",
-    "available": true,
-    "image": "img/95.webp"
-  },
-  {
-    "brand": "EOS",
-    "category": "Body Lotion",
-    "name": "Pink Champagne",
-    "ml": 473,
-    "available": true,
-    "image": "img/35.webp"
-  },
-  {
-    "brand": "EOS",
-    "category": "Body Lotion",
-    "name": "Pomegranate Raspberry",
-    "ml": 473,
-    "available": true,
-    "image": "img/36.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Pure Seduction",
-    "ml": 250,
-    "available": true,
-    "image": "img/37.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Pure Seduction",
-    "ml": 236,
-    "available": true,
-    "image": "img/38.webp"
-  },
-  {
-    "brand": "EOS",
-    "category": "Body Lotion",
-    "name": "Strawberry Dream",
-    "ml": 473,
-    "available": true,
-    "image": "img/39.webp"
-  },
-  {
-    "brand": "Dove",
-    "category": "Body Scrub",
-    "name": "Sugar Cookie",
-    "ml": null,
-    "available": true,
-    "image": "img/93.webp"
-  },
-  {
-    "brand": "Dove",
-    "category": "Body Scrub",
-    "name": "Sugar Cookie Sprinkle",
-    "ml": null,
-    "presentation": "425 g",
-    "available": true,
-    "image": "img/94.webp"
-  },
-  {
     "brand": "Bath & Body Works",
-    "category": "Perfume Mist",
-    "name": "Tangerine Twirl",
-    "ml": 236,
+    "category": "Anti-Bacterial Hand Spray",
+    "name": "Cherry Crush",
+    "ml": 14,
     "available": true,
-    "image": "img/40.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fine Fragance Mist",
-    "name": "Tease",
-    "ml": 250,
-    "available": true,
-    "image": "img/41.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fine Fragance Mist",
-    "name": "Tease Crème Cloud",
-    "ml": 250,
-    "available": true,
-    "image": "img/42.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fine Fragance Mist",
-    "name": "Tease Strawberry Bisou",
-    "ml": 250,
-    "available": true,
-    "image": "img/43.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Hair & Body Mist",
-    "name": "Vanilla Bean Macadamia",
-    "ml": 236,
-    "available": true,
-    "image": "img/44.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Cream Body Wash",
-    "name": "Vanilla Bean Macadamia",
-    "ml": 296,
-    "available": true,
-    "image": "img/45.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Hydrating Body Lotion",
-    "name": "Vanilla Bean Macadamia",
-    "ml": 296,
-    "available": true,
-    "image": "img/46.webp"
-  },
-  {
-    "brand": "EOS",
-    "category": "Body Lotion",
-    "name": "Vanilla Cashmere",
-    "ml": 473,
-    "available": true,
-    "image": "img/47.webp"
-  },
-  {
-    "brand": "Veet",
-    "category": "Hair Remover Cream",
-    "name": "Veet HRC",
-    "ml": 400,
-    "available": true,
-    "image": "img/48.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Velvet Petal",
-    "ml": 236,
-    "available": true,
-    "image": "img/49.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Velvet Petal",
-    "ml": 250,
-    "available": true,
-    "image": "img/50.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fine Fragance Mist",
-    "name": "Very Sexy",
-    "ml": 250,
-    "available": true,
-    "image": "img/51.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Perfume Mist",
-    "name": "Watermelon Whirl",
-    "ml": 236,
-    "available": true,
-    "image": "img/52.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Hair & Body Mist",
-    "name": "White Peach Mango",
-    "ml": 236,
-    "available": true,
-    "image": "img/53.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Hydrating Body Lotion",
-    "name": "White Peach Mango",
-    "ml": 296,
-    "available": true,
-    "image": "img/54.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Cream Body Wash",
-    "name": "White Peach Mango",
-    "ml": 296,
-    "available": true,
-    "image": "img/55.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Shimmer Fragrance Mist",
-    "name": "Apple Aphrodisiac",
-    "ml": 250,
-    "available": true,
-    "image": "img/73.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Shimmer Fragrance Lotion",
-    "name": "Bare Vanilla Bubbly",
-    "ml": 236,
-    "available": true,
-    "image": "img/83.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Shimmer Fragrance Mist",
-    "name": "Bare Vanilla Bubbly",
-    "ml": 250,
-    "available": true,
-    "image": "img/65.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Gift Set",
-    "name": "Bare Vanilla Mini Duo",
-    "ml": "2 × 75",
-    "available": true,
-    "image": "img/59.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Blush Cherry Royale",
-    "ml": 236,
-    "available": true,
-    "image": "img/90.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Blush Cherry Royale",
-    "ml": 250,
-    "available": true,
-    "image": "img/79.webp"
+    "image": "img/100.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -560,6 +270,38 @@ const PRODUCTS = [
     "ml": 250,
     "available": true,
     "image": "img/72.webp"
+  },
+  {
+    "brand": "Vaseline",
+    "category": "Body Lotion",
+    "name": "Cocoa Radiant",
+    "ml": 295,
+    "available": true,
+    "image": "img/21.webp"
+  },
+  {
+    "brand": "Vaseline",
+    "category": "Body Lotion",
+    "name": "Cocoa Radiant",
+    "ml": 600,
+    "available": true,
+    "image": "img/22.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Hydrating Body Lotion",
+    "name": "Coconut Milk Rose",
+    "ml": 296,
+    "available": true,
+    "image": "img/23.webp"
+  },
+  {
+    "brand": "EOS",
+    "category": "Body Lotion",
+    "name": "Coconut Waters",
+    "ml": 473,
+    "available": true,
+    "image": "img/24.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -618,6 +360,30 @@ const PRODUCTS = [
     "image": "img/75.webp"
   },
   {
+    "brand": "Olay",
+    "category": "Bath Set",
+    "name": "Holiday Harmony",
+    "ml": 1093,
+    "available": true,
+    "image": "img/25.webp"
+  },
+  {
+    "brand": "Olay",
+    "category": "Bath Set",
+    "name": "Holiday Hydration",
+    "ml": 1093,
+    "available": true,
+    "image": "img/26.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Wash",
+    "name": "Holiday Treats – 3 Pack",
+    "ml": "3 × 680",
+    "available": true,
+    "image": "img/91.webp"
+  },
+  {
     "brand": "Victoria's Secret",
     "category": "Fragrance Lotion",
     "name": "Indulgent Crème",
@@ -632,6 +398,54 @@ const PRODUCTS = [
     "ml": 250,
     "available": true,
     "image": "img/68.webp"
+  },
+  {
+    "brand": "EOS",
+    "category": "Body Lotion",
+    "name": "Jasmine Peach",
+    "ml": 473,
+    "available": true,
+    "image": "img/27.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Hair & Body Mist",
+    "name": "Lavender Cashmere Wood",
+    "ml": 236,
+    "available": true,
+    "image": "img/28.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Hydrating Body Lotion",
+    "name": "Lavender Cashmere Wood",
+    "ml": 296,
+    "available": true,
+    "image": "img/29.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Love",
+    "ml": 100,
+    "available": true,
+    "image": "img/101.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Lotion",
+    "name": "Love Spell",
+    "ml": 236,
+    "available": true,
+    "image": "img/30.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Mist",
+    "name": "Love Spell",
+    "ml": 250,
+    "available": true,
+    "image": "img/31.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -660,6 +474,22 @@ const PRODUCTS = [
   {
     "brand": "Victoria's Secret",
     "category": "Fragrance Mist",
+    "name": "Midnight Bloom",
+    "ml": 250,
+    "available": true,
+    "image": "img/32.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Lotion",
+    "name": "Midnight Bloom",
+    "ml": 236,
+    "available": true,
+    "image": "img/33.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Mist",
     "name": "Midnight Marshmallow",
     "ml": 250,
     "available": true,
@@ -672,6 +502,63 @@ const PRODUCTS = [
     "ml": 236,
     "available": true,
     "image": "img/87.webp"
+  },
+  {
+    "brand": "Old Spice",
+    "category": "Bath Set",
+    "name": "Old Sice Edition Gift",
+    "ml": 791,
+    "available": true,
+    "image": "img/34.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Pear Delight",
+    "ml": null,
+    "available": true,
+    "image": "img/92.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Peppermint Bark",
+    "ml": null,
+    "presentation": "425 g",
+    "available": true,
+    "image": "img/95.webp"
+  },
+  {
+    "brand": "EOS",
+    "category": "Body Lotion",
+    "name": "Pink Champagne",
+    "ml": 473,
+    "available": true,
+    "image": "img/35.webp"
+  },
+  {
+    "brand": "EOS",
+    "category": "Body Lotion",
+    "name": "Pomegranate Raspberry",
+    "ml": 473,
+    "available": true,
+    "image": "img/36.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Mist",
+    "name": "Pure Seduction",
+    "ml": 250,
+    "available": true,
+    "image": "img/37.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Lotion",
+    "name": "Pure Seduction",
+    "ml": 236,
+    "available": true,
+    "image": "img/38.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -746,6 +633,151 @@ const PRODUCTS = [
     "image": "img/80.webp"
   },
   {
+    "brand": "EOS",
+    "category": "Body Lotion",
+    "name": "Strawberry Dream",
+    "ml": 473,
+    "available": true,
+    "image": "img/39.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Sugar Cookie",
+    "ml": null,
+    "available": true,
+    "image": "img/93.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Sugar Cookie Sprinkle",
+    "ml": null,
+    "presentation": "425 g",
+    "available": true,
+    "image": "img/94.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Perfume Mist",
+    "name": "Tangerine Twirl",
+    "ml": 236,
+    "available": true,
+    "image": "img/40.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Anti-Bacterial Hand Spray",
+    "name": "Tangerine Twirl",
+    "ml": 14,
+    "available": true,
+    "image": "img/102.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Body Lotion",
+    "name": "Tangerine Twirl",
+    "ml": 236,
+    "available": true,
+    "image": "img/103.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fine Fragance Mist",
+    "name": "Tease",
+    "ml": 250,
+    "available": true,
+    "image": "img/41.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Tease",
+    "ml": 100,
+    "available": true,
+    "image": "img/104.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fine Fragance Mist",
+    "name": "Tease Crème Cloud",
+    "ml": 250,
+    "available": true,
+    "image": "img/42.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fine Fragance Mist",
+    "name": "Tease Strawberry Bisou",
+    "ml": 250,
+    "available": true,
+    "image": "img/43.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Tease Strawberry Bisou",
+    "ml": 100,
+    "available": true,
+    "image": "img/105.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Hair & Body Mist",
+    "name": "Vanilla Bean Macadamia",
+    "ml": 236,
+    "available": true,
+    "image": "img/44.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Cream Body Wash",
+    "name": "Vanilla Bean Macadamia",
+    "ml": 296,
+    "available": true,
+    "image": "img/45.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Hydrating Body Lotion",
+    "name": "Vanilla Bean Macadamia",
+    "ml": 296,
+    "available": true,
+    "image": "img/46.webp"
+  },
+  {
+    "brand": "EOS",
+    "category": "Body Lotion",
+    "name": "Vanilla Cashmere",
+    "ml": 473,
+    "available": true,
+    "image": "img/47.webp"
+  },
+  {
+    "brand": "Veet",
+    "category": "Hair Remover Cream",
+    "name": "Veet HRC",
+    "ml": 400,
+    "available": true,
+    "image": "img/48.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Lotion",
+    "name": "Velvet Petal",
+    "ml": 236,
+    "available": true,
+    "image": "img/49.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Mist",
+    "name": "Velvet Petal",
+    "ml": 250,
+    "available": true,
+    "image": "img/50.webp"
+  },
+  {
     "brand": "Victoria's Secret",
     "category": "Shimmer Fragrance Mist",
     "name": "Velvet Petals Bubbly",
@@ -771,74 +803,42 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Eau de Parfum",
-    "name": "Bombshell",
-    "ml": 100,
+    "category": "Fine Fragance Mist",
+    "name": "Very Sexy",
+    "ml": 250,
     "available": true,
-    "image": "img/97.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Eau de Parfum",
-    "name": "Bombshell Intense",
-    "ml": 100,
-    "available": true,
-    "image": "img/98.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Eau de Parfum",
-    "name": "Bombshell Passion",
-    "ml": 100,
-    "available": true,
-    "image": "img/99.webp"
+    "image": "img/51.webp"
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Spray",
-    "name": "Cherry Crush",
-    "ml": 14,
-    "available": true,
-    "image": "img/100.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Eau de Parfum",
-    "name": "Love",
-    "ml": 100,
-    "available": true,
-    "image": "img/101.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Spray",
-    "name": "Tangerine Twirl",
-    "ml": 14,
-    "available": true,
-    "image": "img/102.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Body Lotion",
-    "name": "Tangerine Twirl",
+    "category": "Perfume Mist",
+    "name": "Watermelon Whirl",
     "ml": 236,
     "available": true,
-    "image": "img/103.webp"
+    "image": "img/52.webp"
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Eau de Parfum",
-    "name": "Tease",
-    "ml": 100,
+    "category": "Hair & Body Mist",
+    "name": "White Peach Mango",
+    "ml": 236,
     "available": true,
-    "image": "img/104.webp"
+    "image": "img/53.webp"
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Eau de Parfum",
-    "name": "Tease Strawberry Bisou",
-    "ml": 100,
+    "category": "Hydrating Body Lotion",
+    "name": "White Peach Mango",
+    "ml": 296,
     "available": true,
-    "image": "img/105.webp"
+    "image": "img/54.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Cream Body Wash",
+    "name": "White Peach Mango",
+    "ml": 296,
+    "available": true,
+    "image": "img/55.webp"
   }
 ];
