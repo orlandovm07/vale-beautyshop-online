@@ -768,5 +768,77 @@ const PRODUCTS = [
     "ml": "2 × 75",
     "available": true,
     "image": "img/61.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Bombshell",
+    "ml": 100,
+    "available": true,
+    "image": "img/97.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Bombshell Intense",
+    "ml": 100,
+    "available": true,
+    "image": "img/98.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Bombshell Passion",
+    "ml": 100,
+    "available": true,
+    "image": "img/99.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Anti-Bacterial Hand Spray",
+    "name": "Cherry Crush",
+    "ml": 14,
+    "available": true,
+    "image": "img/100.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Love",
+    "ml": 100,
+    "available": true,
+    "image": "img/101.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Anti-Bacterial Hand Spray",
+    "name": "Tangerine Twirl",
+    "ml": 14,
+    "available": true,
+    "image": "img/102.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Body Lotion",
+    "name": "Tangerine Twirl",
+    "ml": 236,
+    "available": true,
+    "image": "img/103.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Tease",
+    "ml": 100,
+    "available": true,
+    "image": "img/104.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Tease Strawberry Bisou",
+    "ml": 100,
+    "available": true,
+    "image": "img/105.webp"
   }
 ];
