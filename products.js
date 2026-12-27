@@ -208,6 +208,14 @@ const PRODUCTS = [
     "image": "img/26.webp"
   },
   {
+    "brand": "Dove",
+    "category": "Body Wash",
+    "name": "Holiday Treats – 3 Pack",
+    "ml": "3 × 680",
+    "available": true,
+    "image": "img/91.webp"
+  },
+  {
     "brand": "EOS",
     "category": "Body Lotion",
     "name": "Jasmine Peach",
@@ -272,6 +280,23 @@ const PRODUCTS = [
     "image": "img/34.webp"
   },
   {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Pear Delight",
+    "ml": null,
+    "available": true,
+    "image": "img/92.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Peppermint Bark",
+    "ml": null,
+    "presentation": "425 g",
+    "available": true,
+    "image": "img/95.webp"
+  },
+  {
     "brand": "EOS",
     "category": "Body Lotion",
     "name": "Pink Champagne",
@@ -310,6 +335,23 @@ const PRODUCTS = [
     "ml": 473,
     "available": true,
     "image": "img/39.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Sugar Cookie",
+    "ml": null,
+    "available": true,
+    "image": "img/93.webp"
+  },
+  {
+    "brand": "Dove",
+    "category": "Body Scrub",
+    "name": "Sugar Cookie Sprinkle",
+    "ml": null,
+    "presentation": "425 g",
+    "available": true,
+    "image": "img/94.webp"
   },
   {
     "brand": "Bath & Body Works",
@@ -710,6 +752,14 @@ const PRODUCTS = [
     "ml": 250,
     "available": true,
     "image": "img/63.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Shimmer Fragrance Lotion",
+    "name": "Velvet Petals Bubbly",
+    "ml": 236,
+    "available": true,
+    "image": "img/96.webp"
   },
   {
     "brand": "Victoria's Secret",
