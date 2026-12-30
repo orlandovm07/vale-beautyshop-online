@@ -1,21 +1,28 @@
 const PRODUCTS = [
   {
-    "brand": "KEVIN&COCO",
-    "category": "Lipstick Set",
-    "name": "3 Colors Lip Kit",
-    "ml": null,
-    "presentation": "3 piezas",
+    "brand": "Bath & Body Works",
+    "category": "Body Wash",
+    "name": "A Thousand Wishes",
+    "ml": 295,
     "available": true,
     "image": "img/106.webp"
   },
   {
-    "brand": "KEVIN&COCO",
-    "category": "Lipstick Set",
-    "name": "3 Colors Lip Stick Set",
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Body Cream",
+    "name": "A Thousand Wishes",
     "ml": null,
-    "presentation": "3 piezas",
     "available": true,
-    "image": "img/107.webp"
+    "image": "img/114.webp",
+    "presentation": "70 g"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "A Thousand Wishes",
+    "ml": 75,
+    "available": true,
+    "image": "img/115.webp"
   },
   {
     "brand": "Vaseline",
@@ -34,12 +41,12 @@ const PRODUCTS = [
     "image": "img/02.webp"
   },
   {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Afternoon Apple Picking",
-    "ml": 29,
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Lotion",
+    "name": "Amber Romance",
+    "ml": 236,
     "available": true,
-    "image": "img/108.webp"
+    "image": "img/04.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -51,14 +58,6 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Amber Romance",
-    "ml": 236,
-    "available": true,
-    "image": "img/04.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
     "category": "Shimmer Fragrance Mist",
     "name": "Apple Aphrodisiac",
     "ml": 250,
@@ -67,19 +66,19 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Hair & Body Mist",
-    "name": "Apple Golden Amber",
-    "ml": 236,
-    "available": true,
-    "image": "img/05.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
     "category": "Cream Body Wash",
     "name": "Apple Golden Amber",
     "ml": 296,
     "available": true,
     "image": "img/06.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Hair & Body Mist",
+    "name": "Apple Golden Amber",
+    "ml": 236,
+    "available": true,
+    "image": "img/05.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -98,36 +97,20 @@ const PRODUCTS = [
     "image": "img/08.webp"
   },
   {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "At the Beach",
+    "ml": 75,
+    "available": true,
+    "image": "img/116.webp"
+  },
+  {
     "brand": "Victoria's Secret",
     "category": "Fine Fragance Mist",
     "name": "Bare",
     "ml": 250,
     "available": true,
     "image": "img/09.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Bare Vanilla",
-    "ml": 236,
-    "available": true,
-    "image": "img/109.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Bare Vanilla",
-    "ml": 250,
-    "available": true,
-    "image": "img/110.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Bare Vanilla Brûlée",
-    "ml": 250,
-    "available": true,
-    "image": "img/111.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -170,28 +153,12 @@ const PRODUCTS = [
     "image": "img/11.webp"
   },
   {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Black Cherry Merlot",
-    "ml": 29,
+    "brand": "Victoria's Secret",
+    "category": "Cream Body Wash",
+    "name": "Blue Jasmine Water Lily",
+    "ml": 296,
     "available": true,
-    "image": "img/112.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Blackberries & Basil",
-    "ml": 29,
-    "available": true,
-    "image": "img/113.webp"
-  },
-  {
-    "brand": "PINK",
-    "category": "Body Mist",
-    "name": "Blue Crush",
-    "ml": 250,
-    "available": true,
-    "image": "img/114.webp"
+    "image": "img/14.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -211,14 +178,6 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Cream Body Wash",
-    "name": "Blue Jasmine Water Lily",
-    "ml": 296,
-    "available": true,
-    "image": "img/14.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
     "category": "Fragrance Lotion",
     "name": "Blush Cherry Royale",
     "ml": 236,
@@ -235,14 +194,6 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Bombshell",
-    "ml": 250,
-    "available": true,
-    "image": "img/15.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
     "category": "Eau de Parfum",
     "name": "Bombshell",
     "ml": 100,
@@ -251,19 +202,19 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
+    "category": "Fragrance Mist",
+    "name": "Bombshell",
+    "ml": 250,
+    "available": true,
+    "image": "img/15.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
     "category": "Fine Fragance Mist",
     "name": "Bombshell Desire",
     "ml": 250,
     "available": true,
     "image": "img/16.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fine Fragance Mist",
-    "name": "Bombshell Intense",
-    "ml": 250,
-    "available": true,
-    "image": "img/17.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -276,10 +227,10 @@ const PRODUCTS = [
   {
     "brand": "Victoria's Secret",
     "category": "Fine Fragance Mist",
-    "name": "Bombshell Passion",
+    "name": "Bombshell Intense",
     "ml": 250,
     "available": true,
-    "image": "img/18.webp"
+    "image": "img/17.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -292,6 +243,14 @@ const PRODUCTS = [
   {
     "brand": "Victoria's Secret",
     "category": "Fine Fragance Mist",
+    "name": "Bombshell Passion",
+    "ml": 250,
+    "available": true,
+    "image": "img/18.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fine Fragance Mist",
     "name": "Bombshell Seduction",
     "ml": 250,
     "available": true,
@@ -299,51 +258,62 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Bubbly Rosé",
-    "ml": 29,
-    "available": true,
-    "image": "img/115.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Canyon Blooms with Red Poppy",
-    "ml": 250,
-    "available": true,
-    "image": "img/116.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
+    "category": "Travel Size Body Cream",
     "name": "Champagne Apple & Honey",
-    "ml": 29,
+    "ml": null,
     "available": true,
-    "image": "img/117.webp"
+    "image": "img/117.webp",
+    "presentation": "70 g"
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Champagne Toast",
-    "ml": 29,
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "Champagne Apple & Honey",
+    "ml": 75,
     "available": true,
     "image": "img/118.webp"
   },
   {
-    "brand": "Serendipity Bits",
-    "category": "Hand Sanitizer Duo",
-    "name": "Cherry Blossom & Vanilla Honey",
-    "ml": 80,
+    "brand": "Bath & Body Works",
+    "category": "Body Cream",
+    "name": "Champagne Toast",
+    "ml": null,
     "available": true,
-    "image": "img/119.webp"
+    "image": "img/107.webp",
+    "presentation": "226 g"
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Perfume Mist",
-    "name": "Cherry Crush",
-    "ml": 236,
+    "category": "Travel Size Body Cream",
+    "name": "Champagne Toast",
+    "ml": null,
     "available": true,
-    "image": "img/20.webp"
+    "image": "img/119.webp",
+    "presentation": "70 g"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Body Lotion",
+    "name": "Champagne Toast",
+    "ml": 88,
+    "available": true,
+    "image": "img/121.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Body Wash",
+    "name": "Champagne Toast",
+    "ml": 88,
+    "available": true,
+    "image": "img/122.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "Champagne Toast",
+    "ml": 75,
+    "available": true,
+    "image": "img/120.webp"
   },
   {
     "brand": "Bath & Body Works",
@@ -352,6 +322,14 @@ const PRODUCTS = [
     "ml": 14,
     "available": true,
     "image": "img/100.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Perfume Mist",
+    "name": "Cherry Crush",
+    "ml": 236,
+    "available": true,
+    "image": "img/20.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -388,14 +366,6 @@ const PRODUCTS = [
   {
     "brand": "Vaseline",
     "category": "Body Lotion",
-    "name": "Cocoa Glow",
-    "ml": 400,
-    "available": true,
-    "image": "img/120.webp"
-  },
-  {
-    "brand": "Vaseline",
-    "category": "Body Lotion",
     "name": "Cocoa Radiant",
     "ml": 295,
     "available": true,
@@ -410,30 +380,6 @@ const PRODUCTS = [
     "image": "img/22.webp"
   },
   {
-    "brand": "Vaseline",
-    "category": "Lotion",
-    "name": "Cocoa Radiant",
-    "ml": 60,
-    "available": true,
-    "image": "img/121.webp"
-  },
-  {
-    "brand": "PINK",
-    "category": "Body Mist",
-    "name": "Coconut & Creamy",
-    "ml": 75,
-    "available": true,
-    "image": "img/122.webp"
-  },
-  {
-    "brand": "Wish",
-    "category": "Hand Sanitizer Triple",
-    "name": "Coconut Cream / Dragonfruit / Cucumber",
-    "ml": 105,
-    "available": true,
-    "image": "img/123.webp"
-  },
-  {
     "brand": "Victoria's Secret",
     "category": "Hydrating Body Lotion",
     "name": "Coconut Milk Rose",
@@ -442,52 +388,12 @@ const PRODUCTS = [
     "image": "img/23.webp"
   },
   {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Coconut Passion",
-    "ml": 236,
-    "available": true,
-    "image": "img/124.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Coconut Passion",
-    "ml": 250,
-    "available": true,
-    "image": "img/125.webp"
-  },
-  {
     "brand": "EOS",
     "category": "Body Lotion",
     "name": "Coconut Waters",
     "ml": 473,
     "available": true,
     "image": "img/24.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Cozy Vanilla Almond",
-    "ml": 29,
-    "available": true,
-    "image": "img/126.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Cozy Winter Cottage",
-    "ml": 29,
-    "available": true,
-    "image": "img/127.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Cranberry & Eucalyptus",
-    "ml": 29,
-    "available": true,
-    "image": "img/128.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -504,30 +410,6 @@ const PRODUCTS = [
     "ml": 250,
     "available": true,
     "image": "img/77.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Crisp Morning Air",
-    "ml": 29,
-    "available": true,
-    "image": "img/129.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Shimmer Fragrance Mist",
-    "name": "Elixir Nocturne Shimmer",
-    "ml": 250,
-    "available": true,
-    "image": "img/130.webp"
-  },
-  {
-    "brand": "USHAS",
-    "category": "Eyeshadow",
-    "name": "Eyeshadow Palette",
-    "ml": null,
-    "available": true,
-    "image": "img/131.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -555,19 +437,29 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Fresh Balsam",
-    "ml": 29,
+    "category": "Travel Size Body Cream",
+    "name": "Gingham Blue",
+    "ml": null,
     "available": true,
-    "image": "img/132.webp"
+    "image": "img/123.webp",
+    "presentation": "70 g"
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Fresh Sparkling Snow",
-    "ml": 29,
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "Gingham Blue",
+    "ml": 75,
     "available": true,
-    "image": "img/133.webp"
+    "image": "img/124.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Body Cream",
+    "name": "Gingham Gorgeous",
+    "ml": null,
+    "available": true,
+    "image": "img/108.webp",
+    "presentation": "226 g"
   },
   {
     "brand": "Victoria's Secret",
@@ -584,22 +476,6 @@ const PRODUCTS = [
     "ml": 250,
     "available": true,
     "image": "img/75.webp"
-  },
-  {
-    "brand": "USHAS",
-    "category": "Face Powder & Concealer",
-    "name": "Good Vibes — Pressed Powder & Concealer Cream",
-    "ml": null,
-    "available": true,
-    "image": "img/134.webp"
-  },
-  {
-    "brand": "Daise",
-    "category": "Fragrance Body Mist",
-    "name": "Hello — Raspberry & Mint",
-    "ml": 100,
-    "available": true,
-    "image": "img/135.webp"
   },
   {
     "brand": "Olay",
@@ -627,19 +503,11 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Honey Wildflower",
-    "ml": 29,
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "In the Stars",
+    "ml": 75,
     "available": true,
-    "image": "img/136.webp"
-  },
-  {
-    "brand": "Vaseline",
-    "category": "Hand Lotion",
-    "name": "Hydra Healthy",
-    "ml": 100,
-    "available": true,
-    "image": "img/137.webp"
+    "image": "img/125.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -659,11 +527,52 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Japanese Cherry Blossom",
-    "ml": 29,
+    "category": "Body Cream",
+    "name": "Into the Night",
+    "ml": null,
     "available": true,
-    "image": "img/138.webp"
+    "image": "img/109.webp",
+    "presentation": "226 g"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Body Lotion",
+    "name": "Into the Night",
+    "ml": 88,
+    "available": true,
+    "image": "img/127.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "Into the Night",
+    "ml": 75,
+    "available": true,
+    "image": "img/126.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Body Lotion",
+    "name": "Japanese Cherry Blossom",
+    "ml": 236,
+    "available": true,
+    "image": "img/110.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Body Lotion",
+    "name": "Japanese Cherry Blossom",
+    "ml": 88,
+    "available": true,
+    "image": "img/129.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "Japanese Cherry Blossom",
+    "ml": 75,
+    "available": true,
+    "image": "img/128.webp"
   },
   {
     "brand": "EOS",
@@ -690,45 +599,12 @@ const PRODUCTS = [
     "image": "img/29.webp"
   },
   {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Lavender Vanilla",
-    "ml": 29,
-    "available": true,
-    "image": "img/139.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Leaves",
-    "ml": 29,
-    "available": true,
-    "image": "img/140.webp"
-  },
-  {
-    "brand": "Vaseline",
-    "category": "Lip Balm",
-    "name": "Lip Therapy Rosy Lips — 2 Pack",
-    "ml": null,
-    "presentation": "2 × 4.8 g (9.6 g)",
-    "available": true,
-    "image": "img/141.webp"
-  },
-  {
     "brand": "Victoria's Secret",
     "category": "Eau de Parfum",
     "name": "Love",
     "ml": 100,
     "available": true,
     "image": "img/101.webp"
-  },
-  {
-    "brand": "Hold Morning",
-    "category": "Lip Gloss",
-    "name": "Love Lip Gloss — Red",
-    "ml": null,
-    "available": true,
-    "image": "img/142.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -771,20 +647,12 @@ const PRODUCTS = [
     "image": "img/62.webp"
   },
   {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Mahogany Teakwood",
-    "ml": 29,
+    "brand": "Victoria's Secret",
+    "category": "Fragrance Lotion",
+    "name": "Midnight Bloom",
+    "ml": 236,
     "available": true,
-    "image": "img/143.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Marshmallow Pumpkin Latte",
-    "ml": 29,
-    "available": true,
-    "image": "img/144.webp"
+    "image": "img/33.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -793,14 +661,6 @@ const PRODUCTS = [
     "ml": 250,
     "available": true,
     "image": "img/32.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Midnight Bloom",
-    "ml": 236,
-    "available": true,
-    "image": "img/33.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -820,28 +680,12 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Midnight Rouge",
-    "ml": 29,
-    "available": true,
-    "image": "img/145.webp"
-  },
-  {
-    "brand": "Tree Hut",
-    "category": "Body Scrub",
-    "name": "Moroccan Rose",
-    "ml": null,
-    "presentation": "510 g",
-    "available": true,
-    "image": "img/146.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
+    "category": "Body Cream",
     "name": "Ocean",
-    "ml": 29,
+    "ml": null,
     "available": true,
-    "image": "img/147.webp"
+    "image": "img/111.webp",
+    "presentation": "226 g"
   },
   {
     "brand": "Old Spice",
@@ -850,23 +694,6 @@ const PRODUCTS = [
     "ml": 791,
     "available": true,
     "image": "img/34.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Panties",
-    "name": "Panties",
-    "ml": null,
-    "presentation": "1 unidad",
-    "available": true,
-    "image": "img/148.webp"
-  },
-  {
-    "brand": "Daise",
-    "category": "Fragrance Body Mist",
-    "name": "Peachy — Berry & Mandarin",
-    "ml": 100,
-    "available": true,
-    "image": "img/149.webp"
   },
   {
     "brand": "Dove",
@@ -886,22 +713,6 @@ const PRODUCTS = [
     "image": "img/95.webp"
   },
   {
-    "brand": "USHAS",
-    "category": "Blush",
-    "name": "Perfect Touch",
-    "ml": null,
-    "available": true,
-    "image": "img/150.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Pink Candy",
-    "ml": 29,
-    "available": true,
-    "image": "img/151.webp"
-  },
-  {
     "brand": "EOS",
     "category": "Body Lotion",
     "name": "Pink Champagne",
@@ -911,20 +722,38 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Pink Peach Blossom",
-    "ml": 29,
+    "category": "Travel Size Body Cream",
+    "name": "Platinum",
+    "ml": null,
     "available": true,
-    "image": "img/152.webp"
+    "image": "img/130.webp",
+    "presentation": "70 g"
   },
   {
-    "brand": "rhode",
-    "category": "Blush",
-    "name": "Pocket Blush",
-    "ml": null,
-    "presentation": "5.3 g",
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "Platinum",
+    "ml": 75,
     "available": true,
-    "image": "img/153.webp"
+    "image": "img/131.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "PocketBac Holder",
+    "name": "PocketBac Holder - Colores surtidos",
+    "ml": null,
+    "available": true,
+    "image": "img/113.webp",
+    "presentation": "1 Unidad"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "PocketBac Holder",
+    "name": "PocketBac Holder Pink Bow",
+    "ml": null,
+    "available": true,
+    "image": "img/112.webp",
+    "presentation": "1 Unidad"
   },
   {
     "brand": "EOS",
@@ -933,30 +762,6 @@ const PRODUCTS = [
     "ml": 473,
     "available": true,
     "image": "img/36.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Pumpkin Cupcake",
-    "ml": 29,
-    "available": true,
-    "image": "img/154.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Pumpkin Pecan Waffles",
-    "ml": 29,
-    "available": true,
-    "image": "img/155.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Pure Seduction",
-    "ml": 250,
-    "available": true,
-    "image": "img/37.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -969,10 +774,10 @@ const PRODUCTS = [
   {
     "brand": "Victoria's Secret",
     "category": "Fragrance Mist",
-    "name": "Pure Seduction Brûlée",
+    "name": "Pure Seduction",
     "ml": 250,
     "available": true,
-    "image": "img/156.webp"
+    "image": "img/37.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -997,31 +802,6 @@ const PRODUCTS = [
     "ml": "2 × 75",
     "available": true,
     "image": "img/60.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Lotion",
-    "name": "Pure Seduction Whipped",
-    "ml": 236,
-    "available": true,
-    "image": "img/157.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Pure Seduction Whipped",
-    "ml": 250,
-    "available": true,
-    "image": "img/158.webp"
-  },
-  {
-    "brand": "Tree Hut",
-    "category": "Body Scrub",
-    "name": "Rainbow Sherbet",
-    "ml": null,
-    "presentation": "510 g",
-    "available": true,
-    "image": "img/159.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1056,14 +836,6 @@ const PRODUCTS = [
     "image": "img/69.webp"
   },
   {
-    "brand": "Smart Care",
-    "category": "Hand Sanitizer",
-    "name": "Rosewater",
-    "ml": 40,
-    "available": true,
-    "image": "img/160.webp"
-  },
-  {
     "brand": "Victoria's Secret",
     "category": "Fragrance Lotion",
     "name": "Ruby Plum Nights",
@@ -1080,22 +852,6 @@ const PRODUCTS = [
     "image": "img/80.webp"
   },
   {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Snowy Peach Berry",
-    "ml": 29,
-    "available": true,
-    "image": "img/161.webp"
-  },
-  {
-    "brand": "PINK",
-    "category": "Body Mist",
-    "name": "Sparkle & Scent — 4 Piece Set",
-    "ml": 300,
-    "available": true,
-    "image": "img/162.webp"
-  },
-  {
     "brand": "EOS",
     "category": "Body Lotion",
     "name": "Strawberry Dream",
@@ -1105,28 +861,11 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
+    "category": "Travel Size Fine Fragrance Mist",
     "name": "Strawberry Pound Cake",
-    "ml": 29,
+    "ml": 75,
     "available": true,
-    "image": "img/163.webp"
-  },
-  {
-    "brand": "Smart Care",
-    "category": "Hand Sanitizer",
-    "name": "Strawberry Sanitizer & Lip Gloss Set",
-    "ml": 40,
-    "presentation": "40 mL + 6 mL",
-    "available": true,
-    "image": "img/164.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Strawberry Snowflakes",
-    "ml": 29,
-    "available": true,
-    "image": "img/165.webp"
+    "image": "img/132.webp"
   },
   {
     "brand": "Dove",
@@ -1146,38 +885,6 @@ const PRODUCTS = [
     "image": "img/94.webp"
   },
   {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Sundrenched Blooms with Beach Lily",
-    "ml": 250,
-    "available": true,
-    "image": "img/166.webp"
-  },
-  {
-    "brand": "Daise",
-    "category": "Fragrance Body Mist",
-    "name": "Sunny — Vanilla & Coconut",
-    "ml": 100,
-    "available": true,
-    "image": "img/167.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Sunshine & Lemons",
-    "ml": 29,
-    "available": true,
-    "image": "img/168.webp"
-  },
-  {
-    "brand": "Bath & Body Works",
-    "category": "Perfume Mist",
-    "name": "Tangerine Twirl",
-    "ml": 236,
-    "available": true,
-    "image": "img/40.webp"
-  },
-  {
     "brand": "Bath & Body Works",
     "category": "Anti-Bacterial Hand Spray",
     "name": "Tangerine Twirl",
@@ -1194,12 +901,12 @@ const PRODUCTS = [
     "image": "img/103.webp"
   },
   {
-    "brand": "Victoria's Secret",
-    "category": "Fine Fragance Mist",
-    "name": "Tease",
-    "ml": 250,
+    "brand": "Bath & Body Works",
+    "category": "Perfume Mist",
+    "name": "Tangerine Twirl",
+    "ml": 236,
     "available": true,
-    "image": "img/41.webp"
+    "image": "img/40.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1212,10 +919,26 @@ const PRODUCTS = [
   {
     "brand": "Victoria's Secret",
     "category": "Fine Fragance Mist",
+    "name": "Tease",
+    "ml": 250,
+    "available": true,
+    "image": "img/41.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Fine Fragance Mist",
     "name": "Tease Crème Cloud",
     "ml": 250,
     "available": true,
     "image": "img/42.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Eau de Parfum",
+    "name": "Tease Strawberry Bisou",
+    "ml": 100,
+    "available": true,
+    "image": "img/105.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1227,28 +950,11 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Eau de Parfum",
-    "name": "Tease Strawberry Bisou",
-    "ml": 100,
+    "category": "Cream Body Wash",
+    "name": "Vanilla Bean Macadamia",
+    "ml": 296,
     "available": true,
-    "image": "img/105.webp"
-  },
-  {
-    "brand": "Tree Hut",
-    "category": "Body Scrub",
-    "name": "Tropical Mango",
-    "ml": null,
-    "presentation": "510 g",
-    "available": true,
-    "image": "img/169.webp"
-  },
-  {
-    "brand": "PINK",
-    "category": "Body Mist",
-    "name": "Vanilla & Dreamy",
-    "ml": 75,
-    "available": true,
-    "image": "img/170.webp"
+    "image": "img/45.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1257,14 +963,6 @@ const PRODUCTS = [
     "ml": 236,
     "available": true,
     "image": "img/44.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Cream Body Wash",
-    "name": "Vanilla Bean Macadamia",
-    "ml": 296,
-    "available": true,
-    "image": "img/45.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1283,28 +981,12 @@ const PRODUCTS = [
     "image": "img/47.webp"
   },
   {
-    "brand": "Vaseline",
-    "category": "Lotion",
-    "name": "Vanilla Comfort",
-    "ml": 60,
-    "available": true,
-    "image": "img/171.webp"
-  },
-  {
     "brand": "Veet",
     "category": "Hair Remover Cream",
     "name": "Veet HRC",
     "ml": 400,
     "available": true,
     "image": "img/48.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Fragrance Mist",
-    "name": "Velvet Berry Crème",
-    "ml": 250,
-    "available": true,
-    "image": "img/172.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1324,19 +1006,19 @@ const PRODUCTS = [
   },
   {
     "brand": "Victoria's Secret",
-    "category": "Shimmer Fragrance Mist",
-    "name": "Velvet Petals Bubbly",
-    "ml": 250,
-    "available": true,
-    "image": "img/63.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
     "category": "Shimmer Fragrance Lotion",
     "name": "Velvet Petals Bubbly",
     "ml": 236,
     "available": true,
     "image": "img/96.webp"
+  },
+  {
+    "brand": "Victoria's Secret",
+    "category": "Shimmer Fragrance Mist",
+    "name": "Velvet Petals Bubbly",
+    "ml": 250,
+    "available": true,
+    "image": "img/63.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1355,29 +1037,20 @@ const PRODUCTS = [
     "image": "img/51.webp"
   },
   {
-    "brand": "USHAS",
-    "category": "Mascara",
-    "name": "Volume & Longlasting Mascara",
-    "ml": null,
+    "brand": "Bath & Body Works",
+    "category": "Body Lotion",
+    "name": "Warm Vanilla Sugar",
+    "ml": 236,
     "available": true,
-    "image": "img/173.webp"
+    "image": "img/134.webp"
   },
   {
-    "brand": "PINK",
-    "category": "Body Mist",
-    "name": "Warm & Cozy",
+    "brand": "Bath & Body Works",
+    "category": "Travel Size Fine Fragrance Mist",
+    "name": "Warm Vanilla Sugar",
     "ml": 75,
     "available": true,
-    "image": "img/174.webp"
-  },
-  {
-    "brand": "Tree Hut",
-    "category": "Body Scrub",
-    "name": "Watermelon",
-    "ml": null,
-    "presentation": "510 g",
-    "available": true,
-    "image": "img/175.webp"
+    "image": "img/133.webp"
   },
   {
     "brand": "Bath & Body Works",
@@ -1388,20 +1061,12 @@ const PRODUCTS = [
     "image": "img/52.webp"
   },
   {
-    "brand": "Bath & Body Works",
-    "category": "Anti-Bacterial Hand Gel",
-    "name": "Whipped Honey & Vanilla",
-    "ml": 29,
+    "brand": "Victoria's Secret",
+    "category": "Cream Body Wash",
+    "name": "White Peach Mango",
+    "ml": 296,
     "available": true,
-    "image": "img/176.webp"
-  },
-  {
-    "brand": "Sour Lemon",
-    "category": "Hand Sanitizer Duo",
-    "name": "White Peach & Vanilla Bean",
-    "ml": 80,
-    "available": true,
-    "image": "img/177.webp"
+    "image": "img/55.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -1418,13 +1083,5 @@ const PRODUCTS = [
     "ml": 296,
     "available": true,
     "image": "img/54.webp"
-  },
-  {
-    "brand": "Victoria's Secret",
-    "category": "Cream Body Wash",
-    "name": "White Peach Mango",
-    "ml": 296,
-    "available": true,
-    "image": "img/55.webp"
   }
 ];

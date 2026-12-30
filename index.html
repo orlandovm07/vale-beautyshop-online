@@ -60,7 +60,11 @@ html.christmas .holiday-message strong{padding:4px 17px 6px}
 
  /* Product photo viewer. Existing catalog dimensions are preserved. */
 .product .photo-trigger{width:39%;height:205px;background:transparent;border:0;padding:0;display:block;cursor:zoom-in;flex-shrink:0;border-radius:8px}
-.product .photo-trigger img{width:100%;height:100%;display:block;object-fit:contain}
+.product .photo-trigger{position:relative}
+.product .photo-trigger .product-photo{width:100%;height:100%;display:block;object-fit:contain}
+.product .photo-trigger .brand-mark{position:absolute;display:block;object-fit:contain;width:0;height:auto;max-width:none;max-height:none;right:0;bottom:0;z-index:2;pointer-events:none;user-select:none}
+.brand-mark[data-logo-backing="true"]{box-sizing:border-box;background:#343434;border-radius:3px;padding:2px}
+.brand-mark[hidden]{display:none!important}
 .product .photo-trigger:focus-visible{outline:2px solid #9c2454;outline-offset:3px}
 @media(max-width:620px){.product .photo-trigger{width:100%;height:175px}}
 #photo-viewer{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:max(10px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left));border:0;border-radius:0;background:transparent;color:white;box-shadow:none;overflow:hidden}
@@ -73,7 +77,9 @@ html.christmas .holiday-message strong{padding:4px 17px 6px}
 #photo-close{margin-left:auto}
 #photo-scale{font:600 13px system-ui;min-width:42px;text-align:center}
 #photo-stage{flex:1;min-height:0;min-width:0;display:flex;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;touch-action:pan-x pan-y}
-#photo-full{display:block;flex:none;margin:auto;background:white;object-fit:contain;max-width:none;max-height:none;border-radius:5px;cursor:zoom-in}
+#photo-full-frame{position:relative;flex:none;margin:auto;border-radius:5px;overflow:hidden}
+#photo-full{display:block;flex:none;margin:0;background:white;object-fit:contain;max-width:none;max-height:none;border-radius:5px;cursor:zoom-in}
+#photo-full-brand{position:absolute;right:4%;bottom:4%;width:var(--brand-width,12%);height:auto;max-width:none;display:block;pointer-events:none;user-select:none;z-index:2}
 #photo-viewer.is-zoomed #photo-full{cursor:zoom-out}
 body.photo-open{overflow:hidden}
 
@@ -182,7 +188,7 @@ html.newyear .product::after{bottom:5px;right:5px;width:94px;height:98px;backgro
     <button type="button" id="photo-plus" aria-label="Aumentar zoom">+</button>
     <button type="button" id="photo-close" aria-label="Cerrar imagen" autofocus>×</button>
   </div>
-  <div id="photo-stage"><img id="photo-full" alt=""></div>
+  <div id="photo-stage"><div id="photo-full-frame"><img id="photo-full" alt=""><img id="photo-full-brand" class="brand-mark" alt="" aria-hidden="true" hidden></div></div>
 </dialog>
 <script src="products.js"></script><script>
 const $=id=>document.getElementById(id), norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const key of ['brand','category'])for(const val of [...new Set(PRODUCTS.map(p=>p[key]))].sort())$(key).add(new Option(val,val));const icon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19l1-4a9 9 0 1 1 4 4z"/><path d="M9 8c-3 2 4 9 6 6l-2-2-1 1-2-2 1-1z"/></svg>';const presentation=p=>p.presentation||(p.ml==null?'':String(p.ml)+' mL');function whatsappMessage(p){
@@ -191,8 +197,166 @@ const $=id=>document.getElementById(id), norm=s=>String(s).normalize('NFD').repl
  const previewURL=new URL('producto/'+encodeURIComponent(productId)+'.html',document.baseURI);
  return message+'\n\n'+previewURL.href;
 }
-function render(){const q=norm($('search').value),list=PRODUCTS.filter(p=>(!$('brand').value||p.brand===$('brand').value)&&(!$('category').value||p.category===$('category').value)&&norm([p.name,p.brand,p.category,presentation(p)].join(' ')).includes(q));$('count').textContent=list.length+' productos';$('grid').innerHTML=list.map(p=>`<article class="product"><button type="button" class="photo-trigger" aria-label="Ampliar imagen de ${esc(p.name)}"><img loading="lazy" src="${esc(p.image)}" alt="${esc(p.name)}"></button><div class="info"><span class="brand">${esc(p.brand)}</span><h2 class="name">${esc(p.name)}</h2><div class="detail">${esc(p.category)}${presentation(p)?' · '+esc(presentation(p)):''}</div><a class="wa" target="_blank" rel="noopener" href="https://wa.me/50582936973?text=${encodeURIComponent(whatsappMessage(p)).replace(/'/g,'%27')}">${icon}Consultar por WhatsApp</a></div></article>`).join('')||'<p>No se encontraron productos.</p>'}for(const id of ['search','brand','category'])$(id).addEventListener('input',render);render();
-const photoViewer=$('photo-viewer'), photoStage=$('photo-stage'), photoFull=$('photo-full');
+/* Approved brand logos: add another entry here when its artwork is ready.
+   Original catalog product images and WhatsApp preview files remain unchanged. */
+const BRAND_LOGOS={
+  "bathbodyworks": {
+    "src": "logos/bath-body-works.webp",
+    "width": 0.12
+  },
+  "bathandbodyworks": {
+    "src": "logos/bath-body-works.webp",
+    "width": 0.12
+  },
+  "bbw": {
+    "src": "logos/bath-body-works.webp",
+    "width": 0.12
+  },
+  "victoriassecret": {
+    "src": "logos/victorias-secret.png",
+    "width": 0.115
+  },
+  "victoriasecret": {
+    "src": "logos/victorias-secret.png",
+    "width": 0.115
+  },
+  "vs": {
+    "src": "logos/victorias-secret.png",
+    "width": 0.115
+  },
+  "dove": {
+    "src": "logos/dove.png",
+    "width": 0.22
+  },
+  "eos": {
+    "src": "logos/eos.png",
+    "width": 0.13
+  },
+  "evolutionofsmooth": {
+    "src": "logos/eos.png",
+    "width": 0.13
+  },
+  "olay": {
+    "src": "logos/olay.png",
+    "width": 0.25
+  },
+  "oldspice": {
+    "src": "logos/old-spice.png",
+    "width": 0.24
+  },
+  "vaseline": {
+    "src": "logos/vaseline.webp",
+    "width": 0.2
+  },
+  "veet": {
+    "src": "logos/veet.png",
+    "width": 0.21
+  },
+  "daise": {
+    "src": "logos/daise-beauty.png",
+    "width": 0.3,
+    "backing": true
+  },
+  "daisebeauty": {
+    "src": "logos/daise-beauty.png",
+    "width": 0.3,
+    "backing": true
+  },
+  "holdmorning": {
+    "src": "logos/hold-morning.png",
+    "width": 0.31
+  },
+  "kevincoco": {
+    "src": "logos/kevin-coco.webp",
+    "width": 0.32
+  },
+  "kevinandcoco": {
+    "src": "logos/kevin-coco.webp",
+    "width": 0.32
+  },
+  "pink": {
+    "src": "logos/pink.png",
+    "width": 0.25
+  },
+  "victoriassecretpink": {
+    "src": "logos/pink.png",
+    "width": 0.25
+  },
+  "victoriasecretpink": {
+    "src": "logos/pink.png",
+    "width": 0.25
+  },
+  "pinkvictoriassecret": {
+    "src": "logos/pink.png",
+    "width": 0.25
+  },
+  "pinkvictoriasecret": {
+    "src": "logos/pink.png",
+    "width": 0.25
+  },
+  "serendipitybits": {
+    "src": "logos/serendipity-bits.png",
+    "width": 0.35
+  },
+  "smartcare": {
+    "src": "logos/smart-care.png",
+    "width": 0.3
+  },
+  "sourlemon": {
+    "src": "logos/sour-lemon.png",
+    "width": 0.32
+  },
+  "treehut": {
+    "src": "logos/tree-hut.webp",
+    "width": 0.3
+  },
+  "ushas": {
+    "src": "logos/ushas.webp",
+    "width": 0.19
+  },
+  "wish": {
+    "src": "logos/wish.png",
+    "width": 0.22
+  },
+  "rhode": {
+    "src": "logos/rhode.webp",
+    "width": 0.28
+  }
+};
+const brandKey=brand=>norm(brand||'').replace(/[^a-z0-9]/g,'');
+const logoFor=brand=>BRAND_LOGOS[brandKey(brand)]||null;
+function cardBrandLogo(brand){
+ const logo=logoFor(brand);
+ return logo?`<img class="brand-mark" src="${esc(logo.src)}" data-logo-width="${logo.width}" data-logo-backing="${logo.backing===true}" alt="" aria-hidden="true" loading="lazy" hidden>`:'';
+}
+function positionBrandLogo(button){
+ const img=button.querySelector('.product-photo'),logo=button.querySelector('.brand-mark');
+ if(!img||!logo||!img.naturalWidth||!img.naturalHeight||!img.clientWidth||!img.clientHeight){if(logo)logo.hidden=true;return;}
+ const scale=Math.min(img.clientWidth/img.naturalWidth,img.clientHeight/img.naturalHeight);
+ const w=img.naturalWidth*scale,h=img.naturalHeight*scale;
+ const margin=.04;
+ logo.style.width=(w*Number(logo.dataset.logoWidth))+'px';
+ logo.style.right=((img.clientWidth-w)/2+w*margin)+'px';
+ logo.style.bottom=((img.clientHeight-h)/2+h*margin)+'px';
+ logo.hidden=false;
+}
+const brandResizeObserver=typeof ResizeObserver==='function'?new ResizeObserver(entries=>entries.forEach(entry=>positionBrandLogo(entry.target))):null;
+function attachBrandLogos(){
+ if(brandResizeObserver)brandResizeObserver.disconnect();
+ $('grid').querySelectorAll('.photo-trigger').forEach(button=>{
+  const logo=button.querySelector('.brand-mark');
+  if(!logo)return;
+  const img=button.querySelector('.product-photo');
+  img.addEventListener('load',()=>positionBrandLogo(button));
+  img.addEventListener('error',()=>{logo.hidden=true});
+  logo.addEventListener('error',()=>{logo.hidden=true});
+  positionBrandLogo(button);
+  if(brandResizeObserver)brandResizeObserver.observe(button);
+ });
+}
+window.addEventListener('resize',()=>document.querySelectorAll('.photo-trigger').forEach(positionBrandLogo));
+function render(){const q=norm($('search').value),list=PRODUCTS.filter(p=>(!$('brand').value||p.brand===$('brand').value)&&(!$('category').value||p.category===$('category').value)&&norm([p.name,p.brand,p.category,presentation(p)].join(' ')).includes(q));$('count').textContent=list.length+' productos';$('grid').innerHTML=list.map(p=>`<article class="product"><button type="button" class="photo-trigger" aria-label="Ampliar imagen de ${esc(p.name)}" data-brand="${esc(p.brand)}"><img class="product-photo" loading="lazy" src="${esc(p.image)}" alt="${esc(p.name)}">${cardBrandLogo(p.brand)}</button><div class="info"><span class="brand">${esc(p.brand)}</span><h2 class="name">${esc(p.name)}</h2><div class="detail">${esc(p.category)}${presentation(p)?' · '+esc(presentation(p)):''}</div><a class="wa" target="_blank" rel="noopener" href="https://wa.me/50582936973?text=${encodeURIComponent(whatsappMessage(p)).replace(/'/g,'%27')}">${icon}Consultar por WhatsApp</a></div></article>`).join('')||'<p>No se encontraron productos.</p>';attachBrandLogos()}for(const id of ['search','brand','category'])$(id).addEventListener('input',render);render();
+const photoViewer=$('photo-viewer'), photoStage=$('photo-stage'), photoFull=$('photo-full'), photoFullBrand=$('photo-full-brand');
 let zoom=1, photoTrigger=null;
 function sizePhoto(){
  if(!photoViewer.open||!photoFull.naturalWidth)return;
@@ -213,9 +377,14 @@ function changeZoom(next){
  photoStage.scrollTop=y*photoStage.scrollHeight-photoStage.clientHeight/2;
 }
 function openPhoto(button){
- const img=button.querySelector('img');if(!img)return;
+ const img=button.querySelector('.product-photo');if(!img)return;
  photoTrigger=button;zoom=1;
  photoFull.removeAttribute('style');photoFull.alt=img.alt;
+ const logo=logoFor(button.dataset.brand);
+ photoFullBrand.hidden=true;
+ photoFullBrand.dataset.logoBacking=String(!!logo?.backing);
+ if(logo){photoFullBrand.style.setProperty('--brand-width',(logo.width*100)+'%');photoFullBrand.src=logo.src;photoFullBrand.hidden=false;}
+ else{photoFullBrand.removeAttribute('src');photoFullBrand.removeAttribute('style');}
  $('photo-scale').textContent='100%';$('photo-minus').disabled=true;$('photo-plus').disabled=false;
  photoViewer.classList.remove('is-zoomed');
  photoViewer.showModal();document.body.classList.add('photo-open');
@@ -226,6 +395,7 @@ $('grid').addEventListener('click',event=>{
  const button=event.target.closest('.photo-trigger');if(button)openPhoto(button);
 });
 photoFull.addEventListener('load',sizePhoto);
+photoFullBrand.addEventListener('error',()=>{photoFullBrand.hidden=true});
 photoFull.addEventListener('click',()=>changeZoom(zoom===1?2:1));
 $('photo-plus').addEventListener('click',()=>changeZoom(zoom+.5));
 $('photo-minus').addEventListener('click',()=>changeZoom(zoom-.5));
@@ -234,6 +404,7 @@ photoViewer.addEventListener('click',event=>{if(event.target===photoStage||event
 photoViewer.addEventListener('close',()=>{
  document.body.classList.remove('photo-open');
  photoFull.removeAttribute('src');photoFull.removeAttribute('style');
+ photoFullBrand.hidden=true;photoFullBrand.removeAttribute('data-logo-backing');photoFullBrand.removeAttribute('src');photoFullBrand.removeAttribute('style');
  if(photoTrigger&&photoTrigger.isConnected)photoTrigger.focus({preventScroll:true});
  photoTrigger=null;
 });
