@@ -40,7 +40,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "A Thousand Wishes",
     "ml": 75,
     "available": true,
@@ -139,7 +139,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "At the Beach",
     "ml": 75,
     "available": true,
@@ -148,7 +148,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "At the Beach",
     "ml": 236,
     "available": true,
@@ -401,7 +401,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Butterfly",
     "ml": 236,
     "available": true,
@@ -439,7 +439,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Champagne Apple & Honey",
     "ml": 75,
     "available": true,
@@ -495,7 +495,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Champagne Toast",
     "ml": 75,
     "available": true,
@@ -666,7 +666,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Covered in Roses",
     "ml": 236,
     "available": true,
@@ -812,7 +812,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Gingham Blue",
     "ml": 75,
     "available": true,
@@ -831,7 +831,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Gingham Gorgeous",
     "ml": 236,
     "available": true,
@@ -921,7 +921,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "In the Stars",
     "ml": 75,
     "available": true,
@@ -930,7 +930,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "In the Stars",
     "ml": 236,
     "available": true,
@@ -986,7 +986,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Into the Night",
     "ml": 75,
     "available": true,
@@ -1013,7 +1013,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Japanese Cherry Blossom",
     "ml": 75,
     "available": true,
@@ -1031,7 +1031,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Japanese Cherry Blossom",
     "ml": 236,
     "available": true,
@@ -1168,7 +1168,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries All Eyes on Her",
     "ml": 236,
     "available": true,
@@ -1187,7 +1187,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries Amber Era",
     "ml": 236,
     "available": true,
@@ -1206,7 +1206,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries Midnight Addiction",
     "ml": 236,
     "available": true,
@@ -1225,7 +1225,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries Orchid Effect",
     "ml": 236,
     "available": true,
@@ -1244,7 +1244,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries Pink Obsessed",
     "ml": 236,
     "available": true,
@@ -1263,7 +1263,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries Trace of Blue",
     "ml": 236,
     "available": true,
@@ -1282,7 +1282,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries Viva Vanilla",
     "ml": 236,
     "available": true,
@@ -1301,7 +1301,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Luxuries Worth Wanting",
     "ml": 236,
     "available": true,
@@ -1505,7 +1505,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Platinum",
     "ml": 75,
     "available": true,
@@ -1514,7 +1514,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Platinum",
     "ml": 236,
     "available": true,
@@ -1771,7 +1771,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Strawberry Flirt",
     "ml": 236,
     "available": true,
@@ -1790,7 +1790,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Strawberry Pound Cake",
     "ml": 75,
     "available": true,
@@ -1808,7 +1808,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Strawberry Pound Cake",
     "ml": 236,
     "available": true,
@@ -1892,7 +1892,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Sweetest Song",
     "ml": 236,
     "available": true,
@@ -1983,7 +1983,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Touch of Gold",
     "ml": 236,
     "available": true,
@@ -2138,7 +2138,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Very Violet",
     "ml": 236,
     "available": true,
@@ -2184,7 +2184,7 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
-    "category": "Fine Mist",
+    "category": "Mist",
     "name": "Warm Vanilla Sugar",
     "ml": 75,
     "available": true,
