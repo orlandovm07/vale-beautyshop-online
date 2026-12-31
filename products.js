@@ -147,6 +147,25 @@ const PRODUCTS = [
     "originalCategory": "Travel Size Fine Fragrance Mist"
   },
   {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "At the Beach",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/210.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "At the Beach",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/230.webp"
+  },
+  {
     "brand": "Victoria's Secret",
     "category": "Mist",
     "name": "Bare",
@@ -379,6 +398,25 @@ const PRODUCTS = [
     "available": true,
     "image": "img/187.webp",
     "originalCategory": "Anti-Bacterial Hand Gel"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Butterfly",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/211.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Butterfly",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/231.webp"
   },
   {
     "brand": "Victoria's Secret",
@@ -628,6 +666,25 @@ const PRODUCTS = [
   },
   {
     "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Covered in Roses",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/212.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Covered in Roses",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/232.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
     "category": "Hand Sanitizer",
     "name": "Cozy Vanilla Almond",
     "ml": 29,
@@ -773,6 +830,15 @@ const PRODUCTS = [
     "originalCategory": "Body Cream"
   },
   {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Gingham Gorgeous",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/213.webp"
+  },
+  {
     "brand": "Victoria's Secret",
     "category": "Lotion",
     "name": "Golden Sweets",
@@ -863,6 +929,25 @@ const PRODUCTS = [
     "originalCategory": "Travel Size Fine Fragrance Mist"
   },
   {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "In the Stars",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/214.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "In the Stars",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/233.webp"
+  },
+  {
     "brand": "Victoria's Secret",
     "category": "Lotion",
     "name": "Indulgent Crème",
@@ -943,6 +1028,25 @@ const PRODUCTS = [
     "available": true,
     "image": "img/138.webp",
     "originalCategory": "Anti-Bacterial Hand Gel"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Japanese Cherry Blossom",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/215.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Japanese Cherry Blossom",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/234.webp"
   },
   {
     "brand": "EOS",
@@ -1061,6 +1165,158 @@ const PRODUCTS = [
     "available": true,
     "image": "img/62.webp",
     "originalCategory": "Gift Set"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries All Eyes on Her",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/208.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries All Eyes on Her",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/228.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries Amber Era",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/209.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries Amber Era",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/229.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries Midnight Addiction",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/216.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries Midnight Addiction",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/235.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries Orchid Effect",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/217.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries Orchid Effect",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/236.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries Pink Obsessed",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/218.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries Pink Obsessed",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/237.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries Trace of Blue",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/224.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries Trace of Blue",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/243.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries Viva Vanilla",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/226.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries Viva Vanilla",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/245.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Luxuries Worth Wanting",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/227.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Luxuries Worth Wanting",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/246.webp"
   },
   {
     "brand": "Bath & Body Works",
@@ -1255,6 +1511,34 @@ const PRODUCTS = [
     "available": true,
     "image": "img/131.webp",
     "originalCategory": "Travel Size Fine Fragrance Mist"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Platinum",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/219.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Platinum",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/238.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Plum Please",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Perfume Mist",
+    "image": "img/207.webp"
   },
   {
     "brand": "rhode",
@@ -1488,6 +1772,25 @@ const PRODUCTS = [
   {
     "brand": "Bath & Body Works",
     "category": "Mist",
+    "name": "Strawberry Flirt",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/220.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Strawberry Flirt",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/239.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
     "name": "Strawberry Pound Cake",
     "ml": 75,
     "available": true,
@@ -1502,6 +1805,25 @@ const PRODUCTS = [
     "available": true,
     "image": "img/163.webp",
     "originalCategory": "Anti-Bacterial Hand Gel"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Strawberry Pound Cake",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/221.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Strawberry Pound Cake",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/240.webp"
   },
   {
     "brand": "Smart Care",
@@ -1567,6 +1889,25 @@ const PRODUCTS = [
     "available": true,
     "image": "img/168.webp",
     "originalCategory": "Anti-Bacterial Hand Gel"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Sweetest Song",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/222.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Sweetest Song",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/241.webp"
   },
   {
     "brand": "Bath & Body Works",
@@ -1639,6 +1980,25 @@ const PRODUCTS = [
     "available": true,
     "image": "img/43.webp",
     "originalCategory": "Fine Fragance Mist"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Touch of Gold",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/223.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Touch of Gold",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/242.webp"
   },
   {
     "brand": "Tree Hut",
@@ -1775,6 +2135,25 @@ const PRODUCTS = [
     "available": true,
     "image": "img/51.webp",
     "originalCategory": "Fine Fragance Mist"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Mist",
+    "name": "Very Violet",
+    "ml": 236,
+    "available": true,
+    "originalCategory": "Fine Fragrance Mist",
+    "image": "img/225.webp"
+  },
+  {
+    "brand": "Bath & Body Works",
+    "category": "Cream",
+    "name": "Very Violet",
+    "ml": null,
+    "available": true,
+    "originalCategory": "Body Cream",
+    "presentation": "226 g",
+    "image": "img/244.webp"
   },
   {
     "brand": "USHAS",
